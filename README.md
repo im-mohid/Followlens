@@ -2,7 +2,7 @@
 
 Free-to-start Instagram non-followers checker, unfollow tracker, fake follower signals and post engagement analyzer. Public data only. No Instagram password needed.
 
-**App:** https://followlensig.onrender.com/
+**App:** https://www.followlenssig.site/
 **Website and guides:** https://im-mohid.github.io/Followlens/
 
 ## Features

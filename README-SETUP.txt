@@ -1,7 +1,7 @@
 FOLLOWLENS — ADVANCED SEO PACKAGE
 =================================
 Website: https://im-mohid.github.io/Followlens/
-App: https://followlensig.onrender.com/
+App: https://www.followlenssig.site/
 
 WHAT CHANGED
 ------------
