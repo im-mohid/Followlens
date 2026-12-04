@@ -1,10 +1,10 @@
 {
- "id": "https://www.followlenssig.site/",
+ "id": "https://im-mohid.github.io/Followlens/",
  "name": "FollowLensIG",
  "short_name": "FollowLensIG",
  "description": "Instagram non-followers checker, unfollow tracker and engagement analyzer.",
- "start_url": "https://www.followlenssig.site/",
- "scope": "https://www.followlenssig.site/",
+ "start_url": "https://im-mohid.github.io/Followlens/",
+ "scope": "https://im-mohid.github.io/Followlens/",
  "display": "standalone",
  "orientation": "portrait",
  "lang": "en",
